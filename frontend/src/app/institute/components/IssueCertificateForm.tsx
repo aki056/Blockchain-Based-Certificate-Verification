@@ -20,7 +20,7 @@ export default function IssueCertificateForm({ walletConnected, onConnectWallet 
   const [dragOver, setDragOver] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
 
-  const BACKEND_URL = process.env.NEXT_PUBLIC_BACKEND_URL || "/api";
+const BACKEND_URL = "http://localhost:5000";
 
   async function uploadToIPFS(f: File): Promise<string> {
     const fd = new FormData();
